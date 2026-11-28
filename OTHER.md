@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg&w=1000)今日の壁紙: &nbsp;[旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg&w=1000)今日の壁紙: &nbsp;[上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_UHD.jpg)
 <br><br/>
 ![](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_UHD.jpg&w=1000)Today: [Vieille ville et rivière Vltava, Prague, Tchéquie (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_FR-FR4286783845_UHD.jpg)
 <br><br/>
@@ -7,9 +7,9 @@
 <br><br/>
 ![](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_UHD.jpg&w=1000)Today: [Casco antiguo y río Moldava, Praga, Chequia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_ES-ES8901377082_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_UHD.jpg&w=1000)Today: [Butte at sunset, Face Canyon, Lake Powell, Utah, USA (© Jeff Foott/Minden)](https://www.bing.com/th?id=OHR.FaceCanyon_EN-GB5580459617_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_UHD.jpg&w=1000)Today: [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_EN-GB9335121200_UHD.jpg)
 <br><br/>
 ![](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_UHD.jpg&w=1000)Today: [Città Vecchia, fiume Moldava, Praga, Cechia (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_IT-IT0736491794_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.FaceCanyon_PT-BR9349113908_UHD.jpg&w=1000)Today: [Monolito ao pôr do sol, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)](https://www.bing.com/th?id=OHR.FaceCanyon_PT-BR9349113908_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.VltavaPrague_PT-BR9631249556_UHD.jpg&w=1000)Today: [Cidade Antiga e rio Vltava, Praga, República Tcheca (© Lara_Uhryn/Getty Images)](https://www.bing.com/th?id=OHR.VltavaPrague_PT-BR9631249556_UHD.jpg)
 <br><br/>
