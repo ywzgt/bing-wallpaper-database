@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&w=1000)今日图片: &nbsp;[帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&w=1000)今日图片: &nbsp;[瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&w=1000)Today: [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&w=1000)Today: [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)
 <br><br/>

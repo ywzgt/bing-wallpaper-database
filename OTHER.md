@@ -1,15 +1,15 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg&w=1000)今日の壁紙: &nbsp;[コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg&w=1000)今日の壁紙: &nbsp;[歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg&w=1000)Today: [Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_FR-FR3759602204_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg&w=1000)Today: [Cité historique de la Valette, Malte (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_FR-FR3681826465_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg&w=1000)Today: [Kaiserpinguine, Königin-Maud-Land, Antarktis (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_DE-DE3841709810_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg&w=1000)Today: [Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_DE-DE8288666758_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg&w=1000)Today: [Pingüinos emperador, Tierra de la Reina Maud, Antártida (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_UHD.jpg&w=1000)Today: [La ciudad histórica de La Valeta, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_ES-ES7433688038_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-GB0968932187_UHD.jpg&w=1000)Today: [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_EN-GB0968932187_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_UHD.jpg&w=1000)Today: [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-GB9528770369_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg&w=1000)Today: [Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_IT-IT6418038587_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg&w=1000)Today: [La Valletta, città storica, Malta (© RudyBalasko/Getty Images)](https://www.bing.com/th?id=OHR.ValettaSunrise_IT-IT6961262669_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_PT-BR3981040674_UHD.jpg&w=1000)Today: [O Quiraing, Trotternish, Ilha de Skye, Escócia (© Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_PT-BR3981040674_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_PT-BR4857749452_UHD.jpg&w=1000)Today: [Pinguins-imperadores, Terra da Rainha Maud, Antártida (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_PT-BR4857749452_UHD.jpg)
 <br><br/>
