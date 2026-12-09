@@ -1,15 +1,15 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg&w=1000)今日の壁紙: &nbsp;[オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg&w=1000)今日の壁紙: &nbsp;[アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg&w=1000)Today: [Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_FR-FR7446657806_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg&w=1000)Today: [Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_FR-FR8010902694_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg&w=1000)Today: [Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_DE-DE5492760380_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg&w=1000)Today: [Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_DE-DE5931597426_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg&w=1000)Today: [Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_ES-ES9019504366_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg&w=1000)Today: [Templo de Apolo en Side, Antalya, Turquía (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_ES-ES9355754058_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg&w=1000)Today: [Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_EN-GB4709270627_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg&w=1000)Today: [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg&w=1000)Today: [Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_IT-IT4171627670_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg&w=1000)Today: [Tempio di Apollo a Side, Antalya, Turchia (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_IT-IT5531349211_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg&w=1000)Today: [Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)](https://www.bing.com/th?id=OHR.BNPsunrise_PT-BR1172546843_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg&w=1000)Today: [Floresta coberta de neve sob a aurora boreal, Levi, Lapônia, Finlândia (© Roberto Moiola/Getty Images)](https://www.bing.com/th?id=OHR.LaplandTree_PT-BR1548350422_UHD.jpg)
 <br><br/>
