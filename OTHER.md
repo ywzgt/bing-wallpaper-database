@@ -1,15 +1,15 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg&w=1000)今日の壁紙: &nbsp;[夜明けのダマジカ、チェシャー州、イングランド (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_JA-JP8082534450_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg&w=1000)今日の壁紙: &nbsp;[チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg&w=1000)Today: [Daim à l’aube, Cheshire, Angleterre (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_FR-FR4942487795_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg&w=1000)Today: [Sommets himalayens depuis Chopta, Uttarakhand, Inde (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_FR-FR3841166146_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg&w=1000)Today: [Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_DE-DE7311699329_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg&w=1000)Today: [Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_DE-DE6079611070_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_UHD.jpg&w=1000)Today: [Gamo al amanecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_ES-ES4653536997_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_ES-ES7532553846_UHD.jpg&w=1000)Today: [Vista panorámica de los picos del Himalaya desde Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_ES-ES7532553846_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg&w=1000)Today: [Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_UHD.jpg&w=1000)Today: [Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_EN-GB5784541522_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg&w=1000)Today: [Un daino all’alba, Cheshire, Inghilterra (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_IT-IT7145243759_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg&w=1000)Today: [Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_IT-IT6064668741_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg&w=1000)Today: [Templo de Apolo em Side, Antália, Turquia (© ozgurdonmaz/Getty Images)](https://www.bing.com/th?id=OHR.TempleApollo_PT-BR1729064860_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.CheshireDeer_PT-BR7829555728_UHD.jpg&w=1000)Today: [Gamo ao amanhecer, Cheshire, Inglaterra (© Ben Hall/Nature Picture Library)](https://www.bing.com/th?id=OHR.CheshireDeer_PT-BR7829555728_UHD.jpg)
 <br><br/>
