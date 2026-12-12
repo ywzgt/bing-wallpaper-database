@@ -1,15 +1,15 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg&w=1000)今日の壁紙: &nbsp;[ポインセチア (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg&w=1000)今日の壁紙: &nbsp;[夕暮れのアイスランドホース (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg&w=1000)Today: [Poinsettia, l’étoile de Noël (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg&w=1000)Today: [Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_FR-FR2546458116_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg&w=1000)Today: [Weihnachtsstern (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_DE-DE6577030314_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg&w=1000)Today: [Islandpferde bei Sonnenuntergang (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_DE-DE2565840557_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg&w=1000)Today: [Flor de Pascua (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ES-ES7682509625_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg&w=1000)Today: [Caballos islandeses al atardecer (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_ES-ES8116217034_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_UHD.jpg&w=1000)Today: [Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_EN-GB2533391902_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg&w=1000)Today: [Poinsettia plant (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_EN-GB5331787987_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg&w=1000)Today: [Stella di Natale (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_IT-IT6431749698_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg&w=1000)Today: [Cavalli islandesi al tramonto (© Jude Limage/Getty Images)](https://www.bing.com/th?id=OHR.FourGait_IT-IT8088593101_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.ChoptaTrek_PT-BR5670615488_UHD.jpg&w=1000)Today: [Vista panorâmica dos picos do Himalaia a partir de Chopta, Uttarakhand, Índia (© anand purohit/Getty Images)](https://www.bing.com/th?id=OHR.ChoptaTrek_PT-BR5670615488_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_PT-BR1678533442_UHD.jpg&w=1000)Today: [Planta poinsétia (© egiadone/Getty Images)](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_PT-BR1678533442_UHD.jpg)
 <br><br/>
