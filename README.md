@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&w=1000)今日图片: &nbsp;[七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&w=1000)今日图片: &nbsp;[穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&w=1000)Today: [The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)](https://www.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&w=1000)Today: [Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)](https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg)
 <br><br/>
