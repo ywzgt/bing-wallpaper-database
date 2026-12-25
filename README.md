@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&w=1000)今日图片: &nbsp;[冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg&w=1000)今日图片: &nbsp;[峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)](https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&w=1000)Today: [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://www.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&w=1000)Today: [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)
 <br><br/>
