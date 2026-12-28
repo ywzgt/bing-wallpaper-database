@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&w=1000)今日图片: &nbsp;[萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&w=1000)今日图片: &nbsp;[巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)](https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&w=1000)Today: [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&w=1000)Today: [Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)](https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg)
 <br><br/>
