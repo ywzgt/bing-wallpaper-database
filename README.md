@@ -1,5 +1,5 @@
 ## Bing Wallpaper
-![](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&w=1000)今日图片: &nbsp;[跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg&w=1000)今日图片: &nbsp;[在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)
 <br><br/>
-![](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&w=1000)Today: [Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)](https://www.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg)
+![](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&w=1000)Today: [Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)
 <br><br/>
